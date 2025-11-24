@@ -1,0 +1,30 @@
+{
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "helix:test": "ts-node src/helix-test.ts",
+    "helix:embed:test": "ts-node src/helix-embed-test.ts",
+    "ingest:syllables": "ts-node src/scripts/ingest-syllables.ts",
+    "ingest:refs": "ts-node src/scripts/ingest-reference-audio.ts"
+  },
+  "dependencies": {
+    "@types/formidable": "^3.4.6",
+    "@types/react": "^19.2.6",
+    "@types/react-dom": "^19.2.3",
+    "formidable": "^3.5.4",
+    "helix-ts": "^1.0.8",
+    "next": "^16.0.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "autoprefixer": "^10.4.0",
+    "postcss": "^8.4.0",
+    "tailwindcss": "^3.4.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
